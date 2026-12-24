@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi everyone, I'm LisaW24871
 
-<!--
-**LisaW24871/LisaW24871** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · Working on open source
 
-Here are some ideas to get you started:
+> Hey all ✌️ Open-source maintainer — Perl — chess
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Go & PostgreSQL` · `Rust & Linux` · `C#` · `Python & FastAPI` · `Julia` · `Elixir` · `TypeScript`
+
+### Languages
+
+- Native Hindi, fluent Spanish
+
+_Happy coding!_
